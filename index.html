@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Задание на Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+
+  <header class="container py-3">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div class="h4">Магазинчик для моих братков</div>
+      <nav>
+        <ul class="nav flex-column flex-md-row">
+          <li class="nav-item"><a href="#" class="nav-link">Главная</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">О нас</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <nav class="navbar navbar-expand-md navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="#">Лого черный король</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Услуги</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <section class="container min-vh-50 d-flex align-items-center my-5">
+    <div class="text-center w-100">
+      <h1 class="display-4">Hello my black bro!</h1>
+      <p class="lead">Лучшие предложения для моего братишки, прямо у меня на сайте
+      </p>
+      <a href="#" class="btn btn-primary btn-lg">Начать</a>
+    </div>
+  </section>
+
+ 
+  <section class="container my-5">
+    <div class="row g-3">
+      <div class="col-12 col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Товар 1</h5>
+            <p class="card-text">Товар который тебе всегда нужен </p>
+            <a href="#" class="btn btn-primary">Купить</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Товар 2</h5>
+            <p class="card-text">Хочешь курить есть решение </p>
+            <a href="#" class="btn btn-primary">Купить</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Товар 3</h5>
+            <p class="card-text">Не дорого дорогой </p>
+            <a href="#" class="btn btn-primary">Купить</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Товар 4</h5>
+            <p class="card-text">Беляши Кренделя  </p>
+            <a href="#" class="btn btn-primary">Купить</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="container my-5">
+    <div class="row row-cols-2 row-cols-md-3 g-3">
+      <div class="col"><div class="ratio ratio-4x3 bg-secondary"></div></div>
+      <div class="col"><div class="ratio ratio-4x3 bg-secondary"></div></div>
+      <div class="col"><div class="ratio ratio-4x3 bg-secondary"></div></div>
+      <div class="col"><div class="ratio ratio-4x3 bg-secondary"></div></div>
+      <div class="col"><div class="ratio ratio-4x3 bg-secondary"></div></div>
+      <div class="col"><div class="ratio ratio-4x3 bg-secondary"></div></div>
+    </div>
+  </section>
+
+
+  <section class="container my-5">
+    <form>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control w-100" id="email" placeholder="Ваш email">
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Сообщение</label>
+        <textarea class="form-control w-100" id="message" rows="3" placeholder="Ваше сообщение"></textarea>
+      </div>
+      <div class="mb-3 form-check">
+        <input type="checkbox" class="form-check-input" id="agree">
+        <label class="form-check-label" for="agree">Согласен с условиями</label>
+      </div>
+      <button type="submit" class="btn btn-primary">Отправить</button>
+    </form>
+  </section>
+
+
+  <section class="container my-5">
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered">
+        <thead>
+          <tr>
+            <th>Товар</th>
+            <th>Цена</th>
+            <th>Наличие</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Товар Мохито</td><td>90₽</td><td>В наличии</td></tr>
+          <tr><td>Товар Курилка Кренделя</td><td>2450₽</td><td>Нет в наличии</td></tr>
+          <tr><td>Товар CLS E90</td><td>9999991₽</td><td>В наличии</td></tr>
+          <tr><td>Товар Беляши</td><td>Бесценно</td><td>В наличии</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+  <div class="container my-3">
+    <div class="d-none d-md-block text-center text-muted">
+      Этот текст виден только на экранах от 768px и выше
+    </div>
+  </div>
+
+
+  <footer class="container py-4 d-flex flex-column flex-md-row justify-content-between gap-2">
+    <div>© 2025 Все права защищены</div>
+    <div class="d-flex gap-3">
+      <a href="#">Политика</a>
+      <a href="#">Контакты</a>
+      <a href="#">Поддержка</a>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
